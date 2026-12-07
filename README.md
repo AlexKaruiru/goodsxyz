@@ -1,4 +1,4 @@
-# SupleeHub - Flekosteel Landing Page
+# SupleeHub - Landing Page
 
 A full-stack application with React + Vite frontend and Node.js/Express backend, converted from the reference HTML landing page.
 
